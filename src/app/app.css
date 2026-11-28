@@ -1,0 +1,23 @@
+.dashboard{width:min(100%,570px);margin:auto}.topbar{display:flex;justify-content:space-between;align-items:center;margin-bottom:48px}.brand{font-weight:800;font-size:20px}.logo{display:inline-grid;place-items:center;background:#7767e8;border-radius:10px;width:36px;height:36px;margin-right:8px}.tag{color:#a9b6cc;font-size:10px;letter-spacing:1px}.intro{margin-bottom:25px}.eyebrow{color:#ad9dff;font-size:11px;letter-spacing:2px;font-weight:700}.intro h1{font-size:clamp(25px,6vw,35px);line-height:1.2;margin:10px 0}.intro>p:last-child{color:#a9b6cc;font-size:14px}.panel,.notice{background:#1c2a43;border:1px solid #2e405e;border-radius:20px;padding:26px;box-shadow:0 20px 50px #0002}.panel h3{font-size:14px;margin:26px 0 13px}.actions{display:grid;grid-template-columns:repeat(3,1fr);gap:11px}.notice{display:flex;gap:14px;margin-top:18px;align-items:flex-start}.notice-icon{background:#224b43;color:#70e5a1;width:32px;height:32px;border-radius:50%;display:grid;place-items:center;flex-shrink:0}.notice h3{font-size:15px;margin:0 0 7px}.notice p{font-size:13px;color:#aab7cd;margin:0;line-height:1.6}footer{text-align:center;color:#8796b2;font-size:11px;margin:30px 0}@media(max-width:420px){.panel,.notice{padding:18px}.topbar{margin-bottom:32px}.tag{font-size:9px}}
+
+/* Day 14 extra: Signals Basics counter */
+.counter-panel{margin-top:18px;background:linear-gradient(140deg,#222c51,#1b2945 65%,#172b46);border:1px solid #475183;border-radius:20px;padding:25px;box-shadow:0 20px 50px #0002}
+.counter-heading{display:flex;align-items:flex-start;justify-content:space-between;gap:12px}
+.counter-eyebrow{font-size:10px;color:#b2a7ff;letter-spacing:1.8px;font-weight:800;margin:0 0 8px}
+.counter-heading h2{font-size:22px;margin:0 0 8px}.counter-sparkle{color:#b2a7ff}
+.counter-heading p:not(.counter-eyebrow){font-size:12px;line-height:1.6;color:#aab7cd;margin:0}
+.counter-pill{white-space:nowrap;color:#b7f7d1;border:1px solid #396d63;background:#234a48;padding:6px 9px;border-radius:999px;font-size:9px;font-weight:800;letter-spacing:.5px}
+.counter-stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:23px 0 16px}
+.counter-stat{border:1px solid #4a5680;background:#283759;border-radius:15px;padding:17px;display:flex;flex-direction:column;gap:6px}
+.counter-stat.double{background:#302d5d;border-color:#55518b}
+.counter-label{font-size:10px;letter-spacing:1px;color:#b8c5dc;font-weight:700}
+.counter-stat strong{font-size:39px;line-height:1.1;color:#fff}
+.counter-stat small{color:#b2a7ff;font-size:11px}
+.counter-buttons{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.counter-buttons button{border:0;border-radius:12px;padding:13px 8px;font:inherit;font-weight:800;color:#fff;cursor:pointer;transition:transform .15s,filter .15s}
+.counter-buttons button:hover{transform:translateY(-2px);filter:brightness(1.1)}
+.counter-buttons button span{display:block;font-size:10px;opacity:.8;font-weight:500;margin-top:4px}
+.counter-increase{background:#7466e6}.counter-reset{background:#455673}
+.counter-tip{font-size:11px;color:#b4c2da;line-height:1.6;margin:17px 0 0}
+.counter-tip code{color:#d5caff}
+@media(max-width:420px){.counter-panel{padding:17px}.counter-heading h2{font-size:19px}.counter-pill{font-size:8px}.counter-stat{padding:13px}}

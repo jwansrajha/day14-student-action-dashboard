@@ -1,0 +1,1 @@
+button{width:100%;border:0;border-radius:13px;padding:14px 8px;color:#fff;font:inherit;font-weight:700;cursor:pointer;transition:transform .2s,filter .2s,box-shadow .2s}button:hover{transform:translateY(-3px);filter:brightness(1.12);box-shadow:0 8px 20px #0003}button:active{transform:translateY(0)}.green{background:#16a34a}.purple{background:#7767e8}.red{background:#d94c67}

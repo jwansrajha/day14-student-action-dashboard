@@ -1,0 +1,13 @@
+<div class="student">
+  <div class="avatar">{{ name().charAt(0) }}</div>
+  <div class="details">
+    <h2>{{ name() }}</h2>
+    <p>{{ major() }}</p>
+    <span>Birzeit University</span>
+  </div>
+</div>
+<div class="facts">
+  <div><small>STUDENT ID</small><strong>ST-101</strong></div>
+  <div><small>STATUS</small><strong class="active">● Active</strong></div>
+</div>
+<button type="button" class="select" (click)="selectStudent()">Select student →</button>

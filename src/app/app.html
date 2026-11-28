@@ -1,0 +1,42 @@
+<main class="dashboard">
+  <header class="topbar"><div class="brand"><span class="logo">✦</span> StudentHub</div><span class="tag">ANGULAR · DAY 14</span></header>
+  <section class="intro"><p class="eyebrow">COMPONENT COMMUNICATION</p><h1>Student Action Dashboard</h1><p>One parent. Two children. Simple communication.</p></section>
+  <section class="panel">
+    <app-student-card [name]="studentName" major="Computer Science Student" (selected)="onStudentSelected($event)"></app-student-card>
+    <h3>Quick actions</h3>
+    <div class="actions">
+      <app-action-button label="Save" color="green" (pressed)="onAction($event)"></app-action-button>
+      <app-action-button label="Edit" color="purple" (pressed)="onAction($event)"></app-action-button>
+      <app-action-button label="Delete" color="red" (pressed)="onAction($event)"></app-action-button>
+    </div>
+  </section>
+  <section class="counter-panel" aria-label="Signals counter demo">
+    <div class="counter-heading">
+      <div>
+        <p class="counter-eyebrow">SIGNALS BASICS</p>
+        <h2>Reactive Counter <span class="counter-sparkle">✦</span></h2>
+        <p>Try changing the value and watch Angular update it.</p>
+      </div>
+      <span class="counter-pill">LIVE DEMO</span>
+    </div>
+    <div class="counter-stats">
+      <div class="counter-stat">
+        <span class="counter-label">CURRENT COUNT</span>
+        <strong>{{ count() }}</strong>
+        <small>signal()</small>
+      </div>
+      <div class="counter-stat double">
+        <span class="counter-label">DOUBLE VALUE</span>
+        <strong>{{ doubleCount() }}</strong>
+        <small>computed()</small>
+      </div>
+    </div>
+    <div class="counter-buttons">
+      <button class="counter-increase" type="button" (click)="increaseCount()">+ Increase <span>update()</span></button>
+      <button class="counter-reset" type="button" (click)="resetCount()">↺ Reset <span>set(0)</span></button>
+    </div>
+    <p class="counter-tip">✧ Open the browser Console to see <code>effect()</code> logging changes.</p>
+  </section>
+  <section class="notice" aria-live="polite"><span class="notice-icon">✓</span><div><h3>{{ messageTitle }}</h3><p>{{ message }}</p></div></section>
+  <footer>Built with Angular · @Input · @Output · EventEmitter · input() · output() · Signals</footer>
+</main>
