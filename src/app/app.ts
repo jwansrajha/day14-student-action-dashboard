@@ -28,7 +28,7 @@ export class App {
     this.count.set(0);
   }
 
-  studentName = 'Jwan Salah';
+  studentName = 'Sample Student';
   message = 'Choose an action to get started.';
   messageTitle = 'Ready for action';
 
