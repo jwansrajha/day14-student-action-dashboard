@@ -12,10 +12,10 @@ A small, polished Angular project demonstrating **Component Communication**.
 Requires Node.js compatible with Angular 20.
 
 ```bash
-npm install
+npm ci
 npm start
 ```
-Open `http://localhost:4200`.
+Open `http://localhost:4205`.
 
 ## Structure
 - `src/app/app.*`: parent component
@@ -39,11 +39,3 @@ The same dashboard now includes a **Reactive Counter** section. It demonstrates:
 **Files changed:** `src/app/app.ts`, `src/app/app.html`, `src/app/app.css`.
 
 The original `@Input`, `@Output`, `EventEmitter`, `input()` and `output()` examples remain intact. The counter is a Day 14 extension, not a new project.
-
-### Suggested Git commit
-
-```bash
-git add src/app/app.ts src/app/app.html src/app/app.css README.md
-git commit -m "Add Angular Signals counter to Day 14 dashboard"
-git push
-```
